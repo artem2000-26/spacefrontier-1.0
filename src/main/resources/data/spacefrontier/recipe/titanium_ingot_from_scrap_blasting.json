@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "spacefrontier:rocket_scrap"
+  },
+  "result": {
+    "id": "spacefrontier:titanium_ingot"
+  },
+  "experience": 0.5,
+  "cookingtime": 100
+}

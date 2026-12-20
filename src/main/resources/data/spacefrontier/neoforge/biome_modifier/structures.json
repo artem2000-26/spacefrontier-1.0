@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:the_void",
+  "features": [
+    "spacefrontier:iss_wreck",
+    "spacefrontier:rocket_wreck",
+    "spacefrontier:moon_base"
+  ],
+  "step": "surface_structures"
+}

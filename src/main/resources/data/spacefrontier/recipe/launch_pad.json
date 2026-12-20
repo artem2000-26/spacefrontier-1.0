@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "T": {
+      "item": "spacefrontier:titanium_ingot"
+    }
+  },
+  "pattern": [
+    "ISI",
+    "TTT",
+    "ISI"
+  ],
+  "result": {
+    "id": "spacefrontier:launch_pad",
+    "count": 3
+  }
+}

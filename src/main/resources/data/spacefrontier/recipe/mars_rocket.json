@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "spacefrontier:titanium_ingot"
+    },
+    "E": {
+      "item": "spacefrontier:rocket_engine"
+    },
+    "C": {
+      "item": "spacefrontier:fuel_crystal"
+    },
+    "F": {
+      "item": "spacefrontier:iss_fragment"
+    }
+  },
+  "pattern": [
+    "CFC",
+    "TET",
+    "CTC"
+  ],
+  "result": {
+    "id": "spacefrontier:mars_rocket",
+    "count": 1
+  }
+}

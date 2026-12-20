@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "T": {
+      "item": "spacefrontier:titanium_ingot"
+    }
+  },
+  "pattern": [
+    "TT",
+    "TT",
+    "TT"
+  ],
+  "result": {
+    "id": "spacefrontier:space_door",
+    "count": 3
+  }
+}

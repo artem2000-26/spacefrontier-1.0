@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "spacefrontier:moon_stone",
+    "spacefrontier:mars_rock",
+    "spacefrontier:titanium_ore",
+    "spacefrontier:moon_titanium_ore",
+    "spacefrontier:mars_titanium_ore",
+    "spacefrontier:moon_fuel_ore",
+    "spacefrontier:mars_fuel_ore",
+    "spacefrontier:iss_hull",
+    "spacefrontier:iss_panel",
+    "spacefrontier:scorched_hull",
+    "spacefrontier:launch_pad",
+    "spacefrontier:meteorite",
+    "spacefrontier:rocket_plating",
+    "spacefrontier:space_door"
+  ]
+}

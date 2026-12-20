@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "spacefrontier:block/launch_pad"
+    }
+  }
+}

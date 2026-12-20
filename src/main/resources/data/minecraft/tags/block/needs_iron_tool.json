@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "spacefrontier:titanium_ore",
+    "spacefrontier:moon_titanium_ore",
+    "spacefrontier:mars_titanium_ore",
+    "spacefrontier:moon_fuel_ore",
+    "spacefrontier:mars_fuel_ore"
+  ]
+}

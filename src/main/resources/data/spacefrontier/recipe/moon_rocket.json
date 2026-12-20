@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "spacefrontier:titanium_ingot"
+    },
+    "E": {
+      "item": "spacefrontier:rocket_engine"
+    }
+  },
+  "pattern": [
+    " T ",
+    "TET",
+    "TTT"
+  ],
+  "result": {
+    "id": "spacefrontier:moon_rocket",
+    "count": 1
+  }
+}

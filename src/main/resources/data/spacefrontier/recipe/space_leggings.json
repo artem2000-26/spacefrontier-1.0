@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "T": {
+      "item": "spacefrontier:titanium_ingot"
+    }
+  },
+  "pattern": [
+    "TTT",
+    "T T",
+    "T T"
+  ],
+  "result": {
+    "id": "spacefrontier:space_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "spacefrontier:mars",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "spacefrontier:mars",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:the_void"
+    }
+  }
+}

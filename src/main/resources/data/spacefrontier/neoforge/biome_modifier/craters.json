@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:the_void",
+  "features": "spacefrontier:crater",
+  "step": "local_modifications"
+}
